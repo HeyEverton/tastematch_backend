@@ -1,0 +1,19 @@
+{
+    "domain": "Explore",
+    "model": "UserCurrentlyPlaying",
+    "schema": "user_id=foreign,users,id,req;track_name=string,200,req;artist_name=string,200,req;album_cover=string,255;platform_name=string,50;is_playing=boolean;started_at=datetime",
+    "foreignKeys": [
+        {
+            "relation": "belongsTo",
+            "domain": "Auth",
+            "model": "User",
+            "localKey": "user_id",
+            "foreignTable": "users",
+            "foreignKey": "id",
+            "displayField": "name",
+            "required": true
+        }
+    ],
+    "force": true,
+    "generateCompleteStructure": true
+}

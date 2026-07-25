@@ -103,8 +103,8 @@ class MigrationGenerator
                     if (!$fk['required']) {
                         $line .= "->nullable()";
                     }
-
-                    $line .= "->constrained('" . Str::snake(Str::plural($fk['model'])) . "')";
+                    $targetTable = $fk['foreignTable'] ?? ($fk['model'] === 'User' ? 'users' : Str::snake(Str::plural($fk['model'])));
+                    $line .= "->constrained('{$targetTable}')";
 
                     // Define comportamento de delete baseado na obrigatoriedade
                     if ($fk['required']) {

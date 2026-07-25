@@ -538,6 +538,382 @@
             },
             "status": "completed",
             "completed_at": "2025-11-13T14:00:21.058618Z"
+        },
+        {
+            "id": "6a64ec9601d9f",
+            "timestamp": "2026-07-25T17:04:22.007605Z",
+            "action": "generate_domain",
+            "domain": "ConnectedPlatforms",
+            "user": "night",
+            "created": [
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/ConnectedPlatforms/Models/ConnectedPlatform.php"
+            ],
+            "modified": [],
+            "directories": [
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/ConnectedPlatforms",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/ConnectedPlatforms/Controllers",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/ConnectedPlatforms/Enums",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/ConnectedPlatforms/Migrations",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/ConnectedPlatforms/Models",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/ConnectedPlatforms/Requests",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/ConnectedPlatforms/Seeders",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/ConnectedPlatforms/Services"
+            ],
+            "metadata": {
+                "php_version": "8.4.8",
+                "laravel_version": "12.38.1",
+                "is_domain_generator": true,
+                "skip_frontend": true,
+                "skip_backend": false,
+                "with_tests": false,
+                "with_docs": false
+            },
+            "status": "active"
+        },
+        {
+            "id": "6a64eca381e12",
+            "timestamp": "2026-07-25T17:04:35.532010Z",
+            "action": "generate_domain",
+            "domain": "ConnectedPlatforms",
+            "user": "night",
+            "created": [],
+            "modified": [],
+            "directories": [],
+            "metadata": {
+                "php_version": "8.4.8",
+                "laravel_version": "12.38.1",
+                "is_domain_generator": true,
+                "skip_frontend": true,
+                "skip_backend": false,
+                "with_tests": false,
+                "with_docs": false
+            },
+            "status": "completed",
+            "completed_at": "2026-07-25T17:04:35.561264Z"
+        },
+        {
+            "id": "6a64ecc3af250",
+            "timestamp": "2026-07-25T17:05:07.717414Z",
+            "action": "generate_domain",
+            "domain": "MusicDNA",
+            "user": "night",
+            "created": [
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/MusicDNA/Models/MusicalGenre.php",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/MusicDNA/Migrations/2026_07_25_170507_create_musical_genres_table.php",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/MusicDNA/Services/MusicalGenreService.php",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/MusicDNA/Controllers/MusicalGenreController.php",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/MusicDNA/Requests/MusicalGenreRequest.php",
+                "C:\\projetos\\tastematch\\tastematch_backend\\routes/domains/music-d-n-a.php",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/MusicDNA/Seeders/MusicalGenreSeeder.php"
+            ],
+            "modified": [
+                {
+                    "file": "C:\\projetos\\tastematch\\tastematch_backend\\routes/api.php",
+                    "backup": "C:\\projetos\\tastematch\\tastematch_backend\\storage\\framework/rollback/backups/07c6996782e258d3c0c1cc464f4c9beb_api.php"
+                },
+                {
+                    "file": "C:\\projetos\\tastematch\\tastematch_backend\\database\\seeders/DatabaseSeeder.php",
+                    "backup": "C:\\projetos\\tastematch\\tastematch_backend\\storage\\framework/rollback/backups/dd0b370f7733187d57224d487c591296_DatabaseSeeder.php"
+                },
+                {
+                    "file": "C:\\projetos\\tastematch\\tastematch_backend\\config\\permission_list.php",
+                    "backup": "C:\\projetos\\tastematch\\tastematch_backend\\storage\\framework/rollback/backups/dc5e559ea838a79a8dac9e12ed35dfe8_permission_list.php"
+                }
+            ],
+            "directories": [
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/MusicDNA",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/MusicDNA/Controllers",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/MusicDNA/Enums",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/MusicDNA/Migrations",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/MusicDNA/Models",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/MusicDNA/Requests",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/MusicDNA/Seeders",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/MusicDNA/Services"
+            ],
+            "metadata": {
+                "php_version": "8.4.8",
+                "laravel_version": "12.38.1",
+                "is_domain_generator": true,
+                "skip_frontend": true,
+                "skip_backend": false,
+                "with_tests": false,
+                "with_docs": false
+            },
+            "status": "active"
+        },
+        {
+            "id": "6a64edcf63b0d",
+            "timestamp": "2026-07-25T17:09:35.408354Z",
+            "action": "generate_domain",
+            "domain": "MusicDNA",
+            "user": "night",
+            "created": [],
+            "modified": [],
+            "directories": [],
+            "metadata": {
+                "php_version": "8.4.8",
+                "laravel_version": "12.38.1",
+                "is_domain_generator": true,
+                "skip_frontend": true,
+                "skip_backend": false,
+                "with_tests": false,
+                "with_docs": false
+            },
+            "status": "completed",
+            "completed_at": "2026-07-25T17:09:35.437612Z"
+        },
+        {
+            "id": "6a64edecec38a",
+            "timestamp": "2026-07-25T17:10:04.967579Z",
+            "action": "generate_domain",
+            "domain": "Explore",
+            "user": "night",
+            "created": [
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/Explore/Models/UserCurrentlyPlaying.php",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/Explore/Migrations/2026_07_25_171005_create_user_currently_playings_table.php",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/Explore/Services/UserCurrentlyPlayingService.php"
+            ],
+            "modified": [],
+            "directories": [
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/Explore",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/Explore/Controllers",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/Explore/Enums",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/Explore/Migrations",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/Explore/Models",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/Explore/Requests",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/Explore/Seeders",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/Explore/Services"
+            ],
+            "metadata": {
+                "php_version": "8.4.8",
+                "laravel_version": "12.38.1",
+                "is_domain_generator": true,
+                "skip_frontend": true,
+                "skip_backend": false,
+                "with_tests": false,
+                "with_docs": false
+            },
+            "status": "active"
+        },
+        {
+            "id": "6a64ee090f38b",
+            "timestamp": "2026-07-25T17:10:33.062366Z",
+            "action": "generate_domain",
+            "domain": "Explore",
+            "user": "night",
+            "created": [],
+            "modified": [],
+            "directories": [],
+            "metadata": {
+                "php_version": "8.4.8",
+                "laravel_version": "12.38.1",
+                "is_domain_generator": true,
+                "skip_frontend": true,
+                "skip_backend": false,
+                "with_tests": false,
+                "with_docs": false
+            },
+            "status": "completed",
+            "completed_at": "2026-07-25T17:10:33.091454Z"
+        },
+        {
+            "id": "6a64ee4a8de6a",
+            "timestamp": "2026-07-25T17:11:38.581247Z",
+            "action": "generate_domain",
+            "domain": "Connections",
+            "user": "night",
+            "created": [
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/Connections/Models/Friendship.php",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/Connections/Migrations/2026_07_25_171138_create_friendships_table.php",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/Connections/Services/FriendshipService.php",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/Connections/Controllers/FriendshipController.php",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/Connections/Requests/FriendshipRequest.php",
+                "C:\\projetos\\tastematch\\tastematch_backend\\routes/domains/connections.php",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/Connections/Seeders/FriendshipSeeder.php"
+            ],
+            "modified": [
+                {
+                    "file": "C:\\projetos\\tastematch\\tastematch_backend\\routes/api.php",
+                    "backup": "C:\\projetos\\tastematch\\tastematch_backend\\storage\\framework/rollback/backups/07c6996782e258d3c0c1cc464f4c9beb_api.php"
+                },
+                {
+                    "file": "C:\\projetos\\tastematch\\tastematch_backend\\database\\seeders/DatabaseSeeder.php",
+                    "backup": "C:\\projetos\\tastematch\\tastematch_backend\\storage\\framework/rollback/backups/dd0b370f7733187d57224d487c591296_DatabaseSeeder.php"
+                },
+                {
+                    "file": "C:\\projetos\\tastematch\\tastematch_backend\\config\\permission_list.php",
+                    "backup": "C:\\projetos\\tastematch\\tastematch_backend\\storage\\framework/rollback/backups/dc5e559ea838a79a8dac9e12ed35dfe8_permission_list.php"
+                }
+            ],
+            "directories": [
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/Connections",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/Connections/Controllers",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/Connections/Enums",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/Connections/Migrations",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/Connections/Models",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/Connections/Requests",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/Connections/Seeders",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/Connections/Services"
+            ],
+            "metadata": {
+                "php_version": "8.4.8",
+                "laravel_version": "12.38.1",
+                "is_domain_generator": true,
+                "skip_frontend": true,
+                "skip_backend": false,
+                "with_tests": false,
+                "with_docs": false
+            },
+            "status": "active"
+        },
+        {
+            "id": "6a64eee6db101",
+            "timestamp": "2026-07-25T17:14:14.897305Z",
+            "action": "generate_domain",
+            "domain": "Connections",
+            "user": "night",
+            "created": [],
+            "modified": [],
+            "directories": [],
+            "metadata": {
+                "php_version": "8.4.8",
+                "laravel_version": "12.38.1",
+                "is_domain_generator": true,
+                "skip_frontend": true,
+                "skip_backend": false,
+                "with_tests": false,
+                "with_docs": false
+            },
+            "status": "completed",
+            "completed_at": "2026-07-25T17:14:14.929487Z"
+        },
+        {
+            "id": "6a64eeee36c85",
+            "timestamp": "2026-07-25T17:14:22.224413Z",
+            "action": "generate_domain",
+            "domain": "Chat",
+            "user": "night",
+            "created": [
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/Chat/Models/Conversation.php",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/Chat/Migrations/2026_07_25_171422_create_conversations_table.php",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/Chat/Services/ConversationService.php",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/Chat/Controllers/ConversationController.php",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/Chat/Requests/ConversationRequest.php",
+                "C:\\projetos\\tastematch\\tastematch_backend\\routes/domains/chat.php",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/Chat/Seeders/ConversationSeeder.php",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/Chat/Models/DirectMessage.php",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/Chat/Migrations/2026_07_25_171422_create_direct_messages_table.php",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/Chat/Services/DirectMessageService.php",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/Chat/Controllers/DirectMessageController.php",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/Chat/Seeders/DirectMessageSeeder.php"
+            ],
+            "modified": [
+                {
+                    "file": "C:\\projetos\\tastematch\\tastematch_backend\\routes/api.php",
+                    "backup": "C:\\projetos\\tastematch\\tastematch_backend\\storage\\framework/rollback/backups/07c6996782e258d3c0c1cc464f4c9beb_api.php"
+                },
+                {
+                    "file": "C:\\projetos\\tastematch\\tastematch_backend\\database\\seeders/DatabaseSeeder.php",
+                    "backup": "C:\\projetos\\tastematch\\tastematch_backend\\storage\\framework/rollback/backups/dd0b370f7733187d57224d487c591296_DatabaseSeeder.php"
+                },
+                {
+                    "file": "C:\\projetos\\tastematch\\tastematch_backend\\config\\permission_list.php",
+                    "backup": "C:\\projetos\\tastematch\\tastematch_backend\\storage\\framework/rollback/backups/dc5e559ea838a79a8dac9e12ed35dfe8_permission_list.php"
+                }
+            ],
+            "directories": [
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/Chat",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/Chat/Controllers",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/Chat/Enums",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/Chat/Migrations",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/Chat/Models",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/Chat/Requests",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/Chat/Seeders",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/Chat/Services"
+            ],
+            "metadata": {
+                "php_version": "8.4.8",
+                "laravel_version": "12.38.1",
+                "is_domain_generator": true,
+                "skip_frontend": true,
+                "skip_backend": false,
+                "with_tests": false,
+                "with_docs": false
+            },
+            "status": "completed",
+            "completed_at": "2026-07-25T17:14:22.795919Z"
+        },
+        {
+            "id": "6a64ef2a885e1",
+            "timestamp": "2026-07-25T17:15:22.558586Z",
+            "action": "generate_domain",
+            "domain": "ConnectedPlatforms",
+            "user": "night",
+            "created": [],
+            "modified": [],
+            "directories": [],
+            "metadata": {
+                "php_version": "8.4.8",
+                "laravel_version": "12.38.1",
+                "is_domain_generator": true,
+                "skip_frontend": true,
+                "skip_backend": false,
+                "with_tests": false,
+                "with_docs": false
+            },
+            "status": "completed",
+            "completed_at": "2026-07-25T17:15:22.595726Z"
+        },
+        {
+            "id": "6a64ef385b746",
+            "timestamp": "2026-07-25T17:15:36.374623Z",
+            "action": "generate_domain",
+            "domain": "ConnectedPlatforms",
+            "user": "night",
+            "created": [
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/ConnectedPlatforms/Models/ConnectedPlatform.php",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/ConnectedPlatforms/Migrations/2026_07_25_171536_create_connected_platforns_table.php",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/ConnectedPlatforms/Services/ConnectedPlatformService.php",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/ConnectedPlatforms/Controllers/ConnectedPlatformController.php",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/ConnectedPlatforms/Requests/ConnectedPlatformRequest.php",
+                "C:\\projetos\\tastematch\\tastematch_backend\\routes/domains/connected-platforms.php",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/ConnectedPlatforms/Seeders/ConnectedPlatformSeeder.php"
+            ],
+            "modified": [
+                {
+                    "file": "C:\\projetos\\tastematch\\tastematch_backend\\routes/api.php",
+                    "backup": "C:\\projetos\\tastematch\\tastematch_backend\\storage\\framework/rollback/backups/07c6996782e258d3c0c1cc464f4c9beb_api.php"
+                },
+                {
+                    "file": "C:\\projetos\\tastematch\\tastematch_backend\\database\\seeders/DatabaseSeeder.php",
+                    "backup": "C:\\projetos\\tastematch\\tastematch_backend\\storage\\framework/rollback/backups/dd0b370f7733187d57224d487c591296_DatabaseSeeder.php"
+                },
+                {
+                    "file": "C:\\projetos\\tastematch\\tastematch_backend\\config\\permission_list.php",
+                    "backup": "C:\\projetos\\tastematch\\tastematch_backend\\storage\\framework/rollback/backups/dc5e559ea838a79a8dac9e12ed35dfe8_permission_list.php"
+                }
+            ],
+            "directories": [
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/ConnectedPlatforms",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/ConnectedPlatforms/Controllers",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/ConnectedPlatforms/Enums",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/ConnectedPlatforms/Migrations",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/ConnectedPlatforms/Models",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/ConnectedPlatforms/Requests",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/ConnectedPlatforms/Seeders",
+                "C:\\projetos\\tastematch\\tastematch_backend\\app\\Domains/ConnectedPlatforms/Services"
+            ],
+            "metadata": {
+                "php_version": "8.4.8",
+                "laravel_version": "12.38.1",
+                "is_domain_generator": true,
+                "skip_frontend": true,
+                "skip_backend": false,
+                "with_tests": false,
+                "with_docs": false
+            },
+            "status": "completed",
+            "completed_at": "2026-07-25T17:15:36.702924Z"
         }
     ]
 }

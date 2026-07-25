@@ -1,0 +1,57 @@
+{
+    "domain": "Connections",
+    "model": "Friendship",
+    "schema": "user_id=foreign,users,id,req;friend_id=foreign,users,id,req;status=enum,pending|accepted|blocked,req;match_percentage=integer",
+    "foreignKeys": [
+        {
+            "relation": "belongsTo",
+            "domain": "Auth",
+            "model": "User",
+            "localKey": "user_id",
+            "foreignTable": "users",
+            "foreignKey": "id",
+            "displayField": "name",
+            "required": true
+        },
+        {
+            "relation": "belongsTo",
+            "domain": "Auth",
+            "model": "User",
+            "localKey": "friend_id",
+            "foreignTable": "users",
+            "foreignKey": "id",
+            "displayField": "name",
+            "required": true
+        }
+    ],
+    "force": true,
+    "generateCompleteStructure": true,
+    "crud": [
+        {
+            "model": "UserFollow",
+            "schema": "follower_id=foreign,users,id,req;following_id=foreign,users,id,req",
+            "foreignKeys": [
+                {
+                    "relation": "belongsTo",
+                    "domain": "Auth",
+                    "model": "User",
+                    "localKey": "follower_id",
+                    "foreignTable": "users",
+                    "foreignKey": "id",
+                    "displayField": "name",
+                    "required": true
+                },
+                {
+                    "relation": "belongsTo",
+                    "domain": "Auth",
+                    "model": "User",
+                    "localKey": "following_id",
+                    "foreignTable": "users",
+                    "foreignKey": "id",
+                    "displayField": "name",
+                    "required": true
+                }
+            ]
+        }
+    ]
+}

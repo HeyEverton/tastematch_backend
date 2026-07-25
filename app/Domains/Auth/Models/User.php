@@ -15,13 +15,14 @@ use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Foundation\Auth\User as Authenticatable;
 use Illuminate\Notifications\Notifiable;
 use Tymon\JWTAuth\Contracts\JWTSubject;
-
-/**
- * @property string $id
- * @property string $name
- * @property string $email
- * @property \Illuminate\Support\Carbon|null $email_verified_at
- * @property string $password
+use App\Domains\Explore\Models\UserCurrentlyPlaying;
+use Illuminate\Database\Eloquent\Relations\HasMany;
+use App\Domains\Connections\Models\Friendship;/**
+use App\Domains\Connections\Models\Friendship; * @property string $id
+use App\Domains\Chat\Models\Conversation; * @property string $name
+use App\Domains\Chat\Models\Conversation; * @property string $email
+use App\Domains\Chat\Models\DirectMessage; * @property \Illuminate\Support\Carbon|null $email_verified_at
+use App\Domains\ConnectedPlatforms\Models\ConnectedPlatform; * @property string $password
  * @property string|null $foto
  * @property int $termos
  * @property int $ativo
@@ -64,10 +65,18 @@ class User extends Authenticatable implements JWTSubject
      */
     protected $fillable = [
         'name',
+        'username',
         'email',
         'password',
         'tenant_id',
         'foto',
+        'location_name',
+        'latitude',
+        'longitude',
+        'followers_count',
+        'is_private',
+        'is_online',
+        'last_active_at',
         'termos',
         'ativo',
     ];
@@ -162,4 +171,50 @@ class User extends Authenticatable implements JWTSubject
         $this->notify(new VerifyEmail);
     }
     //endregion
+
+    /**
+     * Get the usercurrentlyplayings for this record.
+     *
+     * @return \Illuminate\Database\Eloquent\Relations\HasMany
+     */
+    public function userCurrentlyPlayings(): HasMany
+    {
+        return $this->hasMany(UserCurrentlyPlaying::class);
+    }
+    /**
+     * Get the friendships for this record.
+     *
+     * @return \Illuminate\Database\Eloquent\Relations\HasMany
+     */
+    public function friendships(): HasMany
+    {
+        return $this->hasMany(Friendship::class);
+    }
+    /**
+     * Get the conversations for this record.
+     *
+     * @return \Illuminate\Database\Eloquent\Relations\HasMany
+     */
+    public function conversations(): HasMany
+    {
+        return $this->hasMany(Conversation::class);
+    }
+    /**
+     * Get the directmessages for this record.
+     *
+     * @return \Illuminate\Database\Eloquent\Relations\HasMany
+     */
+    public function directMessages(): HasMany
+    {
+        return $this->hasMany(DirectMessage::class);
+    }
+    /**
+     * Get the connectedplatforns for this record.
+     *
+     * @return \Illuminate\Database\Eloquent\Relations\HasMany
+     */
+    public function connectedPlatforns(): HasMany
+    {
+        return $this->hasMany(ConnectedPlatform::class);
+    }
 }

@@ -1,0 +1,35 @@
+{
+    "domain": "MusicDNA",
+    "model": "MusicalGenre",
+    "schema": "name=string,100,req,unique;slug=string,100,req,unique",
+    "force": true,
+    "generateCompleteStructure": true,
+    "crud": [
+        {
+            "model": "UserMusicalVibe",
+            "schema": "user_id=foreign,users,id,req;musical_genre_id=foreign,musical_genres,id,req",
+            "foreignKeys": [
+                {
+                    "relation": "belongsTo",
+                    "domain": "Auth",
+                    "model": "User",
+                    "localKey": "user_id",
+                    "foreignTable": "users",
+                    "foreignKey": "id",
+                    "displayField": "name",
+                    "required": true
+                },
+                {
+                    "relation": "belongsTo",
+                    "domain": "MusicDNA",
+                    "model": "MusicalGenre",
+                    "localKey": "musical_genre_id",
+                    "foreignTable": "musical_genres",
+                    "foreignKey": "id",
+                    "displayField": "name",
+                    "required": true
+                }
+            ]
+        }
+    ]
+}

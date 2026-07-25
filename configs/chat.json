@@ -1,0 +1,57 @@
+{
+    "domain": "Chat",
+    "model": "Conversation",
+    "schema": "user_one_id=foreign,users,id,req;user_two_id=foreign,users,id,req;last_message_at=datetime",
+    "foreignKeys": [
+        {
+            "relation": "belongsTo",
+            "domain": "Auth",
+            "model": "User",
+            "localKey": "user_one_id",
+            "foreignTable": "users",
+            "foreignKey": "id",
+            "displayField": "name",
+            "required": true
+        },
+        {
+            "relation": "belongsTo",
+            "domain": "Auth",
+            "model": "User",
+            "localKey": "user_two_id",
+            "foreignTable": "users",
+            "foreignKey": "id",
+            "displayField": "name",
+            "required": true
+        }
+    ],
+    "force": true,
+    "generateCompleteStructure": true,
+    "crud": [
+        {
+            "model": "DirectMessage",
+            "schema": "conversation_id=foreign,conversations,id,req;sender_id=foreign,users,id,req;message_text=text,req;is_read=boolean",
+            "foreignKeys": [
+                {
+                    "relation": "belongsTo",
+                    "domain": "Chat",
+                    "model": "Conversation",
+                    "localKey": "conversation_id",
+                    "foreignTable": "conversations",
+                    "foreignKey": "id",
+                    "displayField": "id",
+                    "required": true
+                },
+                {
+                    "relation": "belongsTo",
+                    "domain": "Auth",
+                    "model": "User",
+                    "localKey": "sender_id",
+                    "foreignTable": "users",
+                    "foreignKey": "id",
+                    "displayField": "name",
+                    "required": true
+                }
+            ]
+        }
+    ]
+}

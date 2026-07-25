@@ -1,0 +1,19 @@
+{
+    "domain": "ConnectedPlatforms",
+    "model": "ConnectedPlatform",
+    "schema": "user_id=foreign,users,id,req;platform_name=enum,spotify|apple_music|deezer|youtube_music,req;platform_user_id=string,150;access_token=text;refresh_token=text;expires_at=datetime;is_connected=boolean",
+    "foreignKeys": [
+        {
+            "relation": "belongsTo",
+            "domain": "Auth",
+            "model": "User",
+            "localKey": "user_id",
+            "foreignTable": "users",
+            "foreignKey": "id",
+            "displayField": "name",
+            "required": true
+        }
+    ],
+    "force": true,
+    "generateCompleteStructure": true
+}
